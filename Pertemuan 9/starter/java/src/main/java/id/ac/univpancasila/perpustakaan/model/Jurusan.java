@@ -25,8 +25,8 @@ public class Jurusan {
      *         Tolak null, dan jangan menambahkan yang sudah terdaftar.
      */
     public void daftarkan(Mahasiswa m) {
-        if (m == null) {
-            throw new IllegalArgumentException("Mahasiswa tidak boleh null");
+        if (m == null){
+            throw new  IllegalAccessError("Mahasiswa ga boleh kosong");
         }
         this.mahasiswa.add(m);
     }

@@ -34,7 +34,7 @@ echo '  Budi tetap ada sebagai objek: ', $budi, PHP_EOL;
 echo PHP_EOL;
 echo "========== Perpustakaan Teknik =============", PHP_EOL;
 $perpus = new PerpustakaanService();
-$perpus->tambahKoleksi($buku);
+$perpus->tambahKoleksi(new Buku("PBO-001", "Pemrograman Berorientasi Objek", "A. W. Pribadi", 3));
 
 $hasilPencarian = $perpus->cariKoleksi("PBO-001");
 echo "Hasil Pencarian buku anda: ", $hasilPencarian, PHP_EOL;

@@ -7,7 +7,7 @@ import  id.ac.univpancasila.perpustakaan.service.*;
 import net.datafaker.Faker;
 
 public class Main {
-   public static void main(String[] args) {
+    public static void main(String[] args) {
 
         System.out.println("=== Komposisi: Buku memiliki Bab ===");
         Buku buku = new Buku("PBO-001", "Pemrograman Berorientasi Objek", "A. W. Pribadi", 3);

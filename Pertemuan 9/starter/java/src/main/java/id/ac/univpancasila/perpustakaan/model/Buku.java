@@ -20,13 +20,13 @@ public class Buku {
     private final String penulis;
     private int jumlahEksemplar;
     private final List<Bab> bab = new ArrayList<>();
-    
+
     public Buku(String nomorInduk, String judul, String penulis, int jumlahEksemplar) {
         // TODO 1: tolak jumlah eksemplar negatif.
         if (jumlahEksemplar < 0) {
-            throw new IllegalAccessError("Jumlah eksemplar tidak boleh negatif");
+            throw new IllegalAccessError("Jumlah Eksemplar tidak boleh negatif!");
+            
         }
-
         this.nomorInduk = nomorInduk;
         this.judul = judul;
         this.penulis = penulis;
@@ -57,13 +57,13 @@ public class Buku {
 
     /** TODO 4: kurangi stok; tolak bila sudah nol. */
     public void kurangiStok() {
-        if (jumlahEksemplar <= 0) {
-            System.out.println("Stok Eksemplar sudah habis");
-
-            return;
+        if (jumlahEksemplar == 0){
+            System.out.println("Stok eksampler = 0");
+            return ;
         }
         this.jumlahEksemplar--;
     }
+
     public void tambahStok() { jumlahEksemplar++; }
 
     public String getNomorInduk()  { return nomorInduk; }
