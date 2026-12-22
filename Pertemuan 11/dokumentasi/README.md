@@ -7,7 +7,7 @@
 | **Kelas** | A |
 | **Mata Kuliah** | Pemrograman Berbasis Objek (PBO) |
 | **Pertemuan** | 11 — Collections, Generics, dan Unit Test Pertama |
-| **Tanggal** | 26 November 2026 |
+
 
 ---
 

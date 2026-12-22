@@ -7,7 +7,7 @@
 | **Kelas** | A |
 | **Mata Kuliah** | Pemrograman Berbasis Objek (PBO) |
 | **Pertemuan** | 12 — Refactoring dengan SOLID dan Repository Pattern |
-| **Tanggal** | 26 November 2026 |
+
 
 ---
 
